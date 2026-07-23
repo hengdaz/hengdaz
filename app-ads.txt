@@ -1,0 +1,81 @@
+# app-ads.txt for hengdaz.com
+# Mobile Application Advertising Transparency
+# Version: 1.0
+# Last Updated: 2024-12-15
+
+# ================================================
+# GOOGLE ADMOB
+# ================================================
+pub-XXXXXXXXXXXXXXXX#pub-1234567890123456, DIRECT, gmp_id: ca-app-pub-XXXXXXXX~XXXXXXXXXX
+
+# ================================================
+# FACEBOOK AUDIENCE NETWORK
+# ================================================
+# facebook.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# UNITY ADS
+# ================================================
+# unity3d.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# APPLOVIN
+# ================================================
+# applovin.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# IRONSOURCE
+# ================================================
+# ironsrc.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# MOPUB (TWITTER)
+# ================================================
+# mopub.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# INMOBI
+# ================================================
+# inmobi.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# MINTEGRAL
+# ================================================
+# mintegral.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# LIFTOFF
+# ================================================
+# liftoff.io, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# VUNGLE
+# ================================================
+# vungle.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# CHARTBOOST
+# ================================================
+# chartboost.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# ADCOLONY
+# ================================================
+# adcolony.com, XXXXXXXXXX, DIRECT, XXXXXXXXXXXXXXXXXX
+
+# ================================================
+# OTHER ADVERTISING NETWORKS
+# ================================================
+# Additional advertising networks can be added here as needed
+# Format: domain, network_id, dealer_type, cert_auth_id
+
+# ================================================
+# NOTES
+# ================================================
+# 1. Replace XXXXXXXXXX placeholders with actual publisher IDs from each ad network
+# 2. Update the DIRECT/RESELLER field based on your relationship with each network
+# 3. DIRECT = You have a direct relationship with the ad network
+# 4. RESELLER = You are working through an authorized reseller
+# 5. Update pub IDs when registering with each advertising platform
+# 6. This file should be accessible at: https://hengdaz.com/app-ads.txt
+# 7. Mobile apps should also host this file in the app's root domain or subdomain

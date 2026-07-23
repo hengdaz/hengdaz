@@ -1,0 +1,72 @@
+# Robots.txt for hengdaz.com
+# https://hengdaz.com/robots.txt
+
+# Direct all robots to follow the sitemap
+Sitemap: https://hengdaz.com/sitemap.xml
+
+# Allow all crawlers access to all content
+User-agent: *
+Allow: /
+
+# Crawl-delay directive for polite crawling
+Crawl-delay: 1
+
+# Block access to sensitive directories and files
+Disallow: /admin/
+Disallow: /private/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+
+# Block access to common file types that shouldn't be indexed
+Disallow: /*.php$
+Disallow: /*.cgi$
+Disallow: /*.pl$
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 3
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: Dotbot
+Disallow: /
+
+# Allow mobile apps (if served from subdomain)
+User-agent: *
+Allow: /mobile/
+Allow: /app/
+Allow: /api/
+
+# XML feeds
+Allow: /feed.xml
+Allow: /sitemap.xml
+Allow: /robots.txt
